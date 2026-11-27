@@ -8,11 +8,13 @@ from fastapi.responses import JSONResponse
 from app.routers.auth import router as auth_router
 from app.routers.banking import router as banking_router
 from app.routers.health import router as health_router
+from app.routers.rag import router as rag_router
 
 app = FastAPI(title="BankMind AI", version="1.0.0")
 app.include_router(health_router)
 app.include_router(auth_router)
 app.include_router(banking_router)
+app.include_router(rag_router)
 
 
 @app.exception_handler(RequestValidationError)

@@ -12,3 +12,10 @@ email-validator
 alembic
 pytest
 httpx
+langchain
+langchain-community
+langchain-groq
+langchain-huggingface
+sentence-transformers
+faiss-cpu
+pypdf
